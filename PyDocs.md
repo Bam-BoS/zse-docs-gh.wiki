@@ -1,7 +1,3 @@
-
-## 3. Podstrona "PyDoc"
-
-```markdown
 # PyDoc
 
 **Link:** https://docs.python.org/3/library/pydoc.html
