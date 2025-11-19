@@ -17,3 +17,7 @@ javadoc *.java
 ```
 
 ## Wynik
+
+
+
+← [Powrót do spisu treści](Spis-treści)
