@@ -16,4 +16,5 @@ To narzędzie jest dostępne do pobrania jako PHParchiwum przez społeczność P
 
 
 
-← [Powrót do spisu treści](Spis-treści)
+
+← [Powrót do spisu treści](Home)
