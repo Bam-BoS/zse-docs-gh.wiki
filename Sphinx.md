@@ -11,6 +11,8 @@ pip install sphinx
 
 python3 -m pip install sphinx
 
+```
+
 ## Użycie
 
 sphinx-quickstart
