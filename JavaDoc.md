@@ -14,6 +14,3 @@ javadoc [packages|source-files] [options][@files]
 javadoc MojaKlasa.java
 
 javadoc *.java
-
-
-← [Powrót do spisu treści](Spis-treści)
