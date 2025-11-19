@@ -29,6 +29,9 @@ python3 -m pydoc -w MojModul/MojaKlasa
 ```
 
 ## Wynik
+<img width="1217" alt="PyDocResultScreen" src="https://github.com/user-attachments/assets/ba77b492-9a81-4b61-9761-ee3c2ca49eca" />
+
+
 
 
 ← [Powrót do spisu treści](Home)
