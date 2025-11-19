@@ -1,4 +1,4 @@
-[Spis Treści](Spis-treści)
+[Spis Treści](Home)
 
 ---
 
