@@ -1,6 +1,6 @@
-# Dokumentacja narzędzi do tworzenia dokumentacji
+# Spis treści
 
-## Spis treści
+## Dokumentacja narzędzi do tworzenia dokumentacji
 
 - [JavaDoc](JavaDoc)
 - [PyDoc](PyDoc)
