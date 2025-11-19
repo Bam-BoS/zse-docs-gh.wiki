@@ -1,5 +1,18 @@
-<meta http-equiv="refresh" content="0; url=https://github.com/Bam-BoS/zse-docs-gh/wiki/Spis-treści" />
+# Dokumentacja narzędzi do tworzenia dokumentacji
 
-# Przekierowywanie...
+## Spis treści
 
-Jeśli przekierowanie nie działa, kliknij [tutaj](Spis-treści).
+- [JavaDoc](JavaDoc)
+- [PyDoc](PyDoc)
+- [Sphinx](Sphinx)
+- [phpDocumentator](phpDocumentator)
+- [Autor](Autor)
+
+---
+
+Narzędzia offline do tworzenia dokumentacji:
+
+- **JavaDoc** dla języka Java tworzy witrynę dokumentacji
+- **PyDoc** dla języka Python tworzy dokument HTML lub Python'owski plik pomocy terminalowej
+- **Sphinx** dla języka Python tworzy witrynę dokumentacji
+- **phpDocumentator** dla języka PHP tworzy witrynę dokumentacji
