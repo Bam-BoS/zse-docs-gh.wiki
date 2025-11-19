@@ -15,10 +15,14 @@ python3 -m pip install sphinx
 
 ## Użycie
 
+```bash
+
 sphinx-quickstart
 
 sphinx-build -b [format] [sourcedir] [builddir]
 
 sphinx-build -b html katalogKlas mojaDokumentacja
+
+```
 
 ## Wynik
