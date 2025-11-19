@@ -26,3 +26,7 @@ sphinx-build -b html katalogKlas mojaDokumentacja
 ```
 
 ## Wynik
+
+
+
+← [Powrót do spisu treści](Spis-treści)
