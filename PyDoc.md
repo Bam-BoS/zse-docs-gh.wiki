@@ -31,5 +31,4 @@ python3 -m pydoc -w MojModul/MojaKlasa
 ## Wynik
 
 
-
-← [Powrót do spisu treści](Spis-treści)
+← [Powrót do spisu treści](Home)
