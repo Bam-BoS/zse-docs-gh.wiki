@@ -7,4 +7,4 @@
 - **School:** ZSE, room 201, 2-floor
 - **Link RtD:** [wstaw_URL_do_dokumentacji_RtD]
 
-← [Powrót do spisu treści](Spis-treści)
+← [Powrót do spisu treści](Home)
