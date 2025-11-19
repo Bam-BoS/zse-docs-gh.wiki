@@ -26,7 +26,7 @@ sphinx-build -b html katalogKlas mojaDokumentacja
 ```
 
 ## Wynik
-<img width="1316" alt="Screenshot_20251119_200159" src="https://github.com/user-attachments/assets/dfac3c74-9e3a-41dc-bb32-3c48a05358a9" />
+<img width="1316" alt="SphinxResultScreen" src="https://github.com/user-attachments/assets/dfac3c74-9e3a-41dc-bb32-3c48a05358a9" />
 
 
 
