@@ -13,3 +13,7 @@ To narzędzie jest dostępne do pobrania jako PHParchiwum przez społeczność P
 ```
 
 ## Wynik
+
+
+
+← [Powrót do spisu treści](Spis-treści)
