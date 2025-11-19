@@ -1,5 +1,0 @@
-- [JavaDoc](JavaDoc)
-- [PyDoc](PyDoc)
-- [Sphinx](Sphinx)
-- [PHPDocumentator](PHPDocumentator)
-- [Autor](Autor)
