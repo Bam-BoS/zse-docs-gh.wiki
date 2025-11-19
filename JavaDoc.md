@@ -20,4 +20,5 @@ javadoc *.java
 
 
 
-← [Powrót do spisu treści](Spis-treści)
+
+← [Powrót do spisu treści](Home)
